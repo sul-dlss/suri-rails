@@ -7,7 +7,9 @@ gem 'bootsnap' # Added in Rails 5.2 to speed up boot times
 gem 'committee'
 gem 'honeybadger'
 gem 'okcomputer'
-gem 'pg'
+# Temporary pin until the sul-suri-prod upgrade is complete. See https://github.com/sul-dlss/operations-tasks/issues/4637
+# Once the server upgrade is complete, remove the pin, bundle install and test deploys to all servers.
+gem 'pg', '<= 1.7.0' # pinned on Dec 8, 2026.
 gem 'puma' # Use Puma as the app server
 gem 'rails', '~> 8.1.0'
 
